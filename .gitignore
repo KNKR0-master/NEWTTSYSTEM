@@ -1,0 +1,32 @@
+# Build outputs
+bin/
+obj/
+dist/
+build/
+.next/
+.turbo/
+coverage/
+*.tsbuildinfo
+.dotnet/
+
+# Editor and OS
+.DS_Store
+Thumbs.db
+.vs/
+.vscode/
+*.user
+*.suo
+
+# Environment
+.env
+.env.*
+!.env.example
+
+# Package manager
+node_modules/
+package-lock.json
+pnpm-lock.yaml
+yarn.lock
+
+# Local runtime and logs
+*.log

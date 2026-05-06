@@ -1,0 +1,26 @@
+namespace TTHome.Domain.Entities;
+
+public sealed record QuoteRegistrationDetails(
+    string CustomerName,
+    string DocumentNumber,
+    string StreetAddress,
+    string AddressNumber,
+    string AddressComplement,
+    string Neighborhood,
+    string City,
+    string StateCode,
+    string ZipCode,
+    string IbgeCode,
+    string Email,
+    string Phones,
+    string DeliveryAddress,
+    string AttentionTo,
+    string ArchitectName,
+    string ArchitectHub,
+    string Reference,
+    bool HideTotal,
+    string Introduction,
+    string Observations,
+    string PaymentConditions,
+    string DeliveryLeadTime,
+    string FooterText);
